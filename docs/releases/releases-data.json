@@ -1,0 +1,172 @@
+{
+  "generated_at": "2026-12-06T11:00:52Z",
+  "products": [
+    {
+      "id": "writehawk",
+      "label": "writehawk",
+      "repo": "writehawk",
+      "changelog": "https://github.com/BiosSystem/writehawk/releases",
+      "cli": {
+        "title": "Install via pip (Python 3.11+)",
+        "badge": "CLI",
+        "notice": "Zero runtime dependencies. Works on Windows 10/11, Linux, and NAS (UGOS, DSM, TrueNAS, Unraid).",
+        "blocks": [
+          {
+            "title": "Windows / Linux / macOS",
+            "cmd": "pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.4/writehawk-0.2.4-py3-none-any.whl\nwritehawk scan"
+          },
+          {
+            "title": "Verify Installation",
+            "cmd": "writehawk selftest"
+          }
+        ]
+      },
+      "releases": [
+        {
+          "tag": "v0.2.4",
+          "name": "writehawk 0.2.4",
+          "date": "2026-11-26",
+          "url": "https://github.com/BiosSystem/writehawk/releases/tag/v0.2.4",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "writehawk-0.2.4-py3-none-any.whl",
+              "size": 81859,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.4/writehawk-0.2.4-py3-none-any.whl"
+            },
+            {
+              "name": "writehawk-0.2.4.tar.gz",
+              "size": 82230,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.4/writehawk-0.2.4.tar.gz"
+            },
+            {
+              "name": "writehawk-v0.2.4-bundle.zip",
+              "size": 166925,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.4/writehawk-v0.2.4-bundle.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.3",
+          "name": "writehawk 0.2.3",
+          "date": "2026-11-26",
+          "url": "https://github.com/BiosSystem/writehawk/releases/tag/v0.2.3",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "writehawk-0.2.3-py3-none-any.whl",
+              "size": 81339,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.3/writehawk-0.2.3-py3-none-any.whl"
+            },
+            {
+              "name": "writehawk-0.2.3.tar.gz",
+              "size": 80464,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.3/writehawk-0.2.3.tar.gz"
+            },
+            {
+              "name": "writehawk-v0.2.3-bundle.zip",
+              "size": 161387,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.3/writehawk-v0.2.3-bundle.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.2",
+          "name": "writehawk 0.2.2",
+          "date": "2026-11-25",
+          "url": "https://github.com/BiosSystem/writehawk/releases/tag/v0.2.2",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "writehawk-0.2.2-py3-none-any.whl",
+              "size": 80892,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.2/writehawk-0.2.2-py3-none-any.whl"
+            },
+            {
+              "name": "writehawk-0.2.2.tar.gz",
+              "size": 79877,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.2/writehawk-0.2.2.tar.gz"
+            },
+            {
+              "name": "writehawk-v0.2.2-bundle.zip",
+              "size": 161285,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.2/writehawk-v0.2.2-bundle.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.1",
+          "name": "writehawk 0.2.1",
+          "date": "2026-11-24",
+          "url": "https://github.com/BiosSystem/writehawk/releases/tag/v0.2.1",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "writehawk-0.2.1-py3-none-any.whl",
+              "size": 79588,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.1/writehawk-0.2.1-py3-none-any.whl"
+            },
+            {
+              "name": "writehawk-0.2.1.tar.gz",
+              "size": 77383,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.1/writehawk-0.2.1.tar.gz"
+            },
+            {
+              "name": "writehawk-v0.2.1-bundle.zip",
+              "size": 159679,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.1/writehawk-v0.2.1-bundle.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v0.2.0",
+          "name": "writehawk 0.2.0",
+          "date": "2026-11-22",
+          "url": "https://github.com/BiosSystem/writehawk/releases/tag/v0.2.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "writehawk-0.2.0-py3-none-any.whl",
+              "size": 78887,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.0/writehawk-0.2.0-py3-none-any.whl"
+            },
+            {
+              "name": "writehawk-0.2.0.tar.gz",
+              "size": 75613,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.0/writehawk-0.2.0.tar.gz"
+            },
+            {
+              "name": "writehawk-v0.2.0-bundle.zip",
+              "size": 156355,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.0/writehawk-v0.2.0-bundle.zip"
+            }
+          ]
+        },
+        {
+          "tag": "v0.1.0",
+          "name": "writehawk 0.1.0",
+          "date": "2026-11-22",
+          "url": "https://github.com/BiosSystem/writehawk/releases/tag/v0.1.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "writehawk-0.1.0-py3-none-any.whl",
+              "size": 66476,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.1.0/writehawk-0.1.0-py3-none-any.whl"
+            },
+            {
+              "name": "writehawk-0.1.0.tar.gz",
+              "size": 58468,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.1.0/writehawk-0.1.0.tar.gz"
+            },
+            {
+              "name": "writehawk-v0.1.0-bundle.zip",
+              "size": 139434,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.1.0/writehawk-v0.1.0-bundle.zip"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
