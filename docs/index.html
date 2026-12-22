@@ -377,7 +377,7 @@ unknown rewrite loops: not checked, the file trace needs an elevated terminal
   <div class="wrap">
     <div class="kicker">What it looks for</div>
     <h2>What writehawk checks</h2>
-    <p class="intro">It knows a short list of real problems, each with the vendor's own fix. It also lists any other file that is being rewritten over and over.</p>
+    <p class="intro">It knows a short list of real problems and how each one is fixed. It also lists any other file that is being rewritten over and over.</p>
     <div class="grid two">
       <div class="card">
         <div class="meta">Windows, NVIDIA graphics cards</div>
@@ -392,7 +392,7 @@ unknown rewrite loops: not checked, the file trace needs an elevated terminal
       <div class="card">
         <div class="meta">Any Windows PC, with administrator rights</div>
         <h3>Anything else that writes in a loop</h3>
-        <p>Run as administrator, writehawk watches every file write for a short time and lists any file that keeps being rewritten, with the program that does it. It only reports these.</p>
+        <p>Run as administrator, writehawk watches every file write for a short time and lists any file that keeps being rewritten. It only reports these. To see which program writes it, run <code>python -m writehawk trace</code> as administrator.</p>
       </div>
       <div class="card">
         <div class="meta">Linux and NAS, preview</div>
@@ -412,7 +412,7 @@ unknown rewrite loops: not checked, the file trace needs an elevated terminal
       <li>
         <div>
           <h3>Install Python</h3>
-          <p>writehawk runs on Python, a free program. Download it from <a href="https://www.python.org/downloads/">python.org/downloads</a> (version 3.11 or newer) and open the file you downloaded.</p>
+          <p>writehawk runs on Python, a free program. Download the <a href="https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe">Python 3.14 installer for Windows</a> from python.org and open the file you downloaded. (The big button on python.org now offers the "Python install manager" instead; these steps use the installer.)</p>
           <p>On the first screen of the installer, tick <b>Add python.exe to PATH</b> at the bottom, then click <b>Install Now</b>.</p>
           <p class="small">Already have Python 3.11 or newer? Skip this step.</p>
         </div>
@@ -468,6 +468,7 @@ sudo env PYTHONPATH=$PWD/writehawk-0.2.4-py3-none-any.whl python3 -m writehawk s
       <div class="meaning"><span><span class="pill ok">NOT AFFECTED</span></span><p>Your version never had this problem. Nothing to do.</p></div>
       <div class="meaning"><span><span class="pill ok">MITIGATED</span></span><p>You have the problem version, but a workaround is in place that stops the writing. Update when you can.</p></div>
       <div class="meaning"><span><span class="pill warn">EXPOSED</span></span><p>You have a version with the problem (or, on Linux, the recommended setting is missing). It was not seen writing during the check. Update as the result says.</p></div>
+      <div class="meaning"><span><span class="pill warn">VERSION UNKNOWN</span></span><p>writehawk could not read your graphics driver's version, so it cannot tell whether you have the fix. Updating the driver is the safe choice.</p></div>
       <div class="meaning"><span><span class="pill bad">ACTIVE</span></span><p>The problem is writing to your drive right now. Update as the result says, or use the workaround below until you can.</p></div>
     </div>
   </div>

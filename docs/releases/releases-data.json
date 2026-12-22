@@ -7,17 +7,21 @@
       "repo": "writehawk",
       "changelog": "https://github.com/BiosSystem/writehawk/releases",
       "cli": {
-        "title": "Install via pip (Python 3.11+)",
+        "title": "Run with Python 3.11 or newer",
         "badge": "CLI",
-        "notice": "Zero runtime dependencies. Works on Windows 10/11, Linux, and NAS (UGOS, DSM, TrueNAS, Unraid).",
+        "notice": "Nothing else to install. Windows 10 and 11 (run on Windows 11; a Windows 10 PC has not run it yet). Linux and NAS as a preview (run on a UGREEN NAS with UGOS Pro and in Linux containers). Not for macOS.",
         "blocks": [
           {
-            "title": "Windows / Linux / macOS",
-            "cmd": "pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.4/writehawk-0.2.4-py3-none-any.whl\nwritehawk scan"
+            "title": "Windows (PowerShell)",
+            "cmd": "python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.4/writehawk-0.2.4-py3-none-any.whl\npython -m writehawk scan"
           },
           {
-            "title": "Verify Installation",
-            "cmd": "writehawk selftest"
+            "title": "Linux and NAS (no install needed)",
+            "cmd": "curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.4/writehawk-0.2.4-py3-none-any.whl\nPYTHONPATH=$PWD/writehawk-0.2.4-py3-none-any.whl python3 -m writehawk scan"
+          },
+          {
+            "title": "Check this machine",
+            "cmd": "python -m writehawk selftest"
           }
         ]
       },

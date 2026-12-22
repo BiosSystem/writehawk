@@ -30,8 +30,10 @@ guide for people who have never used a command line.
 
 ## Check a Windows PC
 
-1. Install [Python](https://www.python.org/downloads/) 3.11 or newer. On the
-   first screen of the installer, tick **Add python.exe to PATH**.
+1. Install Python 3.11 or newer, for example the
+   [Python 3.14 installer for Windows](https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe).
+   On its first screen, tick **Add python.exe to PATH**. (The big button on
+   python.org now offers the Python install manager instead.)
 2. Open PowerShell and install writehawk:
 
    ```powershell
@@ -94,6 +96,7 @@ Summary: your graphics driver has 1 known problem. Update it to the version name
 | `NOT AFFECTED` | The installed version never had this problem |
 | `FIXED` | The vendor's fix or the recommended setting is in place |
 | `MITIGATED` | The problem version is installed, but a workaround stops the writing |
+| `VERSION UNKNOWN` | The graphics driver's version could not be read, so the fix cannot be told; updating the driver is the safe choice |
 | `EXPOSED` | The problem version is installed (on Linux: the recommended setting is missing); it was not seen writing during the check |
 | `ACTIVE` | The problem was seen writing to the drive during the check |
 
