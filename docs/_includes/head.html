@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title }} | writehawk Help</title>
+<title>{% if page.layout == "article" %}{{ page.title }} | {% endif %}writehawk Help</title>
 <meta name="description" content="{{ page.description }}">
 <meta name="author" content="BiosSystem">
 <link rel="canonical" href="{{ site.site_url }}{{ page.url }}">
