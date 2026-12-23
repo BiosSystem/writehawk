@@ -7,7 +7,7 @@
 Made by [BiosSystem](https://github.com/BiosSystem)
 
 [Project page](https://biossystem.github.io/writehawk/) ·
-[Download 0.2.4](https://github.com/BiosSystem/writehawk/releases/tag/v0.2.4) ·
+[Download 0.2.5](https://github.com/BiosSystem/writehawk/releases/tag/v0.2.5) ·
 [Changelog](CHANGELOG.md) ·
 [Security](SECURITY.md)
 
@@ -37,7 +37,7 @@ guide for people who have never used a command line.
 2. Open PowerShell and install writehawk:
 
    ```powershell
-   python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.4/writehawk-0.2.4-py3-none-any.whl
+   python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.5/writehawk-0.2.5-py3-none-any.whl
    ```
 
 3. Run the check. It watches for about 20 seconds and changes nothing:
@@ -48,21 +48,21 @@ guide for people who have never used a command line.
 
 Run the same command in a PowerShell opened as administrator for the full
 check: writehawk then also watches every file write and lists any file that
-keeps being rewritten.
+keeps being rewritten, with the program that does it.
 
 On Linux or a NAS, writehawk runs straight from the downloaded file, with
 nothing to install. This also works where `pip` is missing, as on UGREEN UGOS.
 The last line is the full check as root:
 
 ```sh
-curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.4/writehawk-0.2.4-py3-none-any.whl
-PYTHONPATH=$PWD/writehawk-0.2.4-py3-none-any.whl python3 -m writehawk scan
-sudo env PYTHONPATH=$PWD/writehawk-0.2.4-py3-none-any.whl python3 -m writehawk scan
+curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.5/writehawk-0.2.5-py3-none-any.whl
+PYTHONPATH=$PWD/writehawk-0.2.5-py3-none-any.whl python3 -m writehawk scan
+sudo env PYTHONPATH=$PWD/writehawk-0.2.5-py3-none-any.whl python3 -m writehawk scan
 ```
 
 ## Example
 
-Output of writehawk 0.2.4 for a PC with the affected NVIDIA driver (the
+Output of writehawk 0.2.5 for a PC with the affected NVIDIA driver (the
 graphics card is an example, source links are left out):
 
 ```text
