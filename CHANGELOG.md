@@ -3,6 +3,21 @@
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.2.5] - 2026-12-24
+
+### Added
+
+- The full check (run as administrator or root) names the program behind each
+  file that keeps being rewritten: `C:\App\state.db: 12.0 MB, rewritten
+  3000x, by app.exe`. The JSON report carries the same name.
+
+### Fixed
+
+- A full check that listed a file being rewritten over and over still ended with
+  "nothing needs your attention". The summary line now counts those files too.
+- On Linux, a file another program had open before the check started could be
+  listed under the name of a file writehawk itself had open.
+
 ## [0.2.4] - 2026-11-26
 
 Found by the first run on a real NAS (UGREEN, UGOS Pro).
