@@ -3,6 +3,13 @@
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Documentation
+
+- The project site has a [Help section](https://biossystem.github.io/writehawk/help/)
+  with articles for users, administrators and scripts, and a search.
+
 ## [0.2.5] - 2026-12-24
 
 ### Added

@@ -1,0 +1,10 @@
+---
+layout: null
+---
+{% assign articles = site.pages | where: "layout", "article" | sort: "order" %}<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>{{ site.site_url }}/</loc></url>
+<url><loc>{{ site.site_url }}/releases/</loc></url>
+<url><loc>{{ site.site_url }}/help/</loc></url>
+{% for a in articles %}<url><loc>{{ site.site_url }}{{ a.url }}</loc><lastmod>{{ a.updated }}</lastmod></url>
+{% endfor %}</urlset>

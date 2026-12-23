@@ -1,0 +1,36 @@
+{% include head.html %}
+{% assign articles = site.pages | where: "layout", "article" | sort: "order" %}
+<div class="wrap cols">
+<nav class="side" aria-label="Help articles">
+{% assign last = "" %}{% for a in articles %}{% if a.section != last %}{% unless forloop.first %}</ul>{% endunless %}<h2>{{ a.section }}</h2><ul>{% assign last = a.section %}{% endif %}<li><a href="{{ a.url | remove_first: '/help/' }}"{% if a.url == page.url %} aria-current="page"{% endif %}>{{ a.title }}</a></li>{% endfor %}</ul>
+</nav>
+<main id="content">
+<nav class="crumbs" aria-label="Breadcrumb"><ol>
+  <li><a href="../">writehawk</a></li>
+  <li><a href="./">Help</a></li>
+  <li><a href="./#{{ page.section | slugify }}">{{ page.section }}</a></li>
+  <li aria-current="page">{{ page.title }}</li>
+</ol></nav>
+<article>
+<h1>{{ page.title }}</h1>
+<p class="lede">{{ page.description }}</p>
+<p class="updated">Updated <time datetime="{{ page.updated }}">{{ page.updated }}</time>, for version {{ site.version }}</p>
+<p class="who"><b>Who can do this:</b> {{ page.who }}</p>
+{{ content }}
+</article>
+<nav class="next" aria-label="Previous and next article">
+{% for a in articles %}{% if a.url == page.url %}
+{% unless forloop.first %}{% assign i = forloop.index0 | minus: 1 %}<a rel="prev" href="{{ articles[i].url | remove_first: '/help/' }}"><small>Previous</small>{{ articles[i].title }}</a>{% endunless %}
+{% unless forloop.last %}{% assign i = forloop.index0 | plus: 1 %}<a rel="next" href="{{ articles[i].url | remove_first: '/help/' }}"><small>Next</small>{{ articles[i].title }}</a>{% endunless %}
+{% endif %}{% endfor %}
+</nav>
+</main>
+</div>
+<script type="application/ld+json">
+[{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"writehawk","item":"{{ site.site_url }}/"},
+{"@type":"ListItem","position":2,"name":"Help","item":"{{ site.site_url }}/help/"},
+{"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ site.site_url }}{{ page.url }}"}]},
+{"@context":"https://schema.org","@type":"Article","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"dateModified":"{{ page.updated }}","author":{"@type":"Organization","name":"BiosSystem"}}]
+</script>
+{% include foot.html %}

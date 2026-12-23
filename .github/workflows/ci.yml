@@ -41,8 +41,17 @@ jobs:
             echo "filler word found"; exit 1
           fi
 
+      - name: Build the site as GitHub Pages does
+        uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1.0.13
+        with:
+          source: docs
+          destination: _site
+
+      - name: Help articles are complete and all links resolve
+        run: python3 .github/check_help.py _site
+
       - name: Download links name one version
         run: |
-          versions=$(grep -h -o -E 'releases/download/v[0-9]+\.[0-9]+\.[0-9]+' README.md docs/index.html | sort -u)
+          versions=$(grep -h -o -E 'releases/download/v[0-9]+\.[0-9]+\.[0-9]+' README.md docs/index.html docs/_config.yml | sort -u)
           echo "$versions"
           test "$(echo "$versions" | wc -l)" -eq 1
