@@ -1,0 +1,54 @@
+---
+title: Help
+description: Step by step articles for checking a computer with writehawk, reading the result and fixing what it finds.
+---
+{% include head.html %}
+{% assign articles = site.pages | where: "layout", "article" | sort: "order" %}
+<main id="content" class="wrap home">
+<h1>writehawk Help</h1>
+<p class="lede">How to check a computer, read the result and fix what it finds.</p>
+<form class="search" role="search" hidden>
+  <label for="q">Search the articles</label>
+  <input id="q" type="search" autocomplete="off" placeholder="For example: undo, Docker, EXPOSED">
+  <p id="count" role="status"></p>
+</form>
+<ul class="cards">
+  <li><a href="check-windows.html"><b>Check a Windows PC</b>Four steps, for people who have never used a command line.</a></li>
+  <li><a href="check-linux-nas.html"><b>Check Linux or a NAS</b>Runs from one downloaded file, nothing to install.</a></li>
+  <li><a href="read-the-result.html"><b>Understand the result</b>What each word means and what to do about it.</a></li>
+  <li><a href="workaround.html"><b>Apply or undo a workaround</b>For administrators, with a way back.</a></li>
+  <li><a href="troubleshooting.html"><b>Something does not work</b>The common messages and what helps.</a></li>
+</ul>
+<div id="list">
+{% assign last = "" %}{% for a in articles %}{% if a.section != last %}{% unless forloop.first %}</ul></section>{% endunless %}<section><h2 id="{{ a.section | slugify }}">{{ a.section }}</h2><ul>{% assign last = a.section %}{% endif %}<li data-name="{{ a.url | remove_first: '/help/' }}"><a href="{{ a.url | remove_first: '/help/' }}">{{ a.title }}</a><span>{{ a.description }}</span></li>{% endfor %}</ul></section>
+</div>
+</main>
+<script>
+  // The full list is in the page; search only hides what does not match.
+  (function () {
+    var form = document.querySelector(".search"), box = document.getElementById("q");
+    var count = document.getElementById("count"), index = null;
+    fetch("search.json").then(function (r) { return r.json(); }).then(function (data) {
+      index = data; form.hidden = false;
+      box.value = new URLSearchParams(location.search).get("q") || "";
+      find();
+    }).catch(function () {});
+    form.addEventListener("submit", function (e) { e.preventDefault(); });
+    box.addEventListener("input", find);
+    function find() {
+      var words = box.value.toLowerCase().split(/\s+/).filter(Boolean), hits = 0;
+      index.forEach(function (a) {
+        var text = (a.title + " " + a.description + " " + a.text).toLowerCase();
+        var ok = words.every(function (w) { return text.indexOf(w) >= 0; });
+        document.querySelector('[data-name="' + a.name + '"]').hidden = !ok;
+        if (ok) { hits++; }
+      });
+      document.querySelectorAll("#list section").forEach(function (s) {
+        s.hidden = !s.querySelector("li:not([hidden])");
+      });
+      document.querySelector(".cards").hidden = words.length > 0;
+      count.textContent = !words.length ? "" : hits === 1 ? "1 article" : hits + " articles";
+    }
+  })();
+</script>
+{% include foot.html %}
