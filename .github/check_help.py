@@ -44,6 +44,8 @@ def main(root):
                 target, folder = link[len(SITE) + 1:], root
             elif urlsplit(link).scheme:
                 continue
+            elif link.startswith("/writehawk/"):
+                target, folder = link[len("/writehawk/"):], root
             else:
                 target, folder = link, os.path.dirname(path)
             parts = urlsplit(target)
