@@ -25,7 +25,7 @@ jobs:
 
       - name: Required files are present
         run: |
-          for f in README.md CHANGELOG.md LICENSE SECURITY.md docs/index.html docs/og.png; do
+          for f in README.md CHANGELOG.md HISTORY.md LICENSE SECURITY.md docs/index.html docs/og.png; do
             test -f "$f" || { echo "missing: $f"; exit 1; }
           done
 

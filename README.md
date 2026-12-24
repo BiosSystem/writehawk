@@ -10,6 +10,7 @@ Made by [BiosSystem](https://github.com/BiosSystem)
 [Download 0.2.5](https://github.com/BiosSystem/writehawk/releases/tag/v0.2.5) ·
 [Help](https://biossystem.github.io/writehawk/help/) ·
 [Changelog](CHANGELOG.md) ·
+[History](HISTORY.md) ·
 [Security](SECURITY.md)
 
 </div>
