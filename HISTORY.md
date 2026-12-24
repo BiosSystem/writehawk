@@ -38,7 +38,7 @@ Tried and not reached:
 - No Windows 10 PC was available. Windows Sandbox only offers the version of
   the PC it runs on.
 
-## December 2026: checked claims, 0.2.5 and Help
+## December 2026: checked claims, Help, 0.2.5 and 0.2.6
 
 - 6 December: the [releases archive](https://biossystem.github.io/writehawk/releases/)
   (#17).
@@ -51,3 +51,7 @@ Tried and not reached:
 - 24 December: [Help](https://biossystem.github.io/writehawk/help/), 15 articles
   for users, administrators and scripts (#23). A check fails when a link is dead
   or an article is incomplete.
+- 24 December: 0.2.6. Writing the Help articles showed that the scheduled
+  report never ran when writehawk was started from the downloaded file. Letting
+  the schedule use the download itself was dropped, because root would then run
+  a file that a normal user can replace. It uses a copy only root can change.

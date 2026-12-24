@@ -66,8 +66,10 @@ Everything is read only except `fix --apply`, `rollback --apply` and
 - `watch install` registers one scheduled task on Windows, which runs
   `writehawk report` as SYSTEM and writes `%ProgramData%\writehawk\report.json`,
   or one cron entry on Linux (`/etc/cron.d/writehawk-report`, writing
-  `/var/lib/writehawk/report.json`). It changes nothing else. `watch remove`
-  deletes it.
+  `/var/lib/writehawk/report.json`). When writehawk runs from the downloaded
+  file, it also copies that file to `/var/lib/writehawk/writehawk.whl`, so that
+  root's schedule never runs a file a standard user can replace. It changes
+  nothing else. `watch remove` deletes the entry and the copy.
 
 ## Rules for future changes
 
@@ -90,6 +92,7 @@ before the change, and every change can be undone from that record.
   alerts for outdated actions were switched on.
 - 26 November, 0.2.4: `selftest` names root-owned Linux programs correctly. The
   check itself was right.
+- 24 December, 0.2.6: the scheduled report runs from a copy only root can change.
 
 ## In scope
 

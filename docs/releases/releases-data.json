@@ -13,11 +13,11 @@
         "blocks": [
           {
             "title": "Windows (PowerShell)",
-            "cmd": "python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.5/writehawk-0.2.5-py3-none-any.whl\npython -m writehawk scan"
+            "cmd": "python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl\npython -m writehawk scan"
           },
           {
             "title": "Linux and NAS (no install needed)",
-            "cmd": "curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.5/writehawk-0.2.5-py3-none-any.whl\nPYTHONPATH=$PWD/writehawk-0.2.5-py3-none-any.whl python3 -m writehawk scan"
+            "cmd": "curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl\nPYTHONPATH=$PWD/writehawk-0.2.6-py3-none-any.whl python3 -m writehawk scan"
           },
           {
             "title": "Check this machine",
@@ -26,6 +26,30 @@
         ]
       },
       "releases": [
+        {
+          "tag": "v0.2.6",
+          "name": "writehawk 0.2.6",
+          "date": "2026-12-24",
+          "url": "https://github.com/BiosSystem/writehawk/releases/tag/v0.2.6",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "writehawk-0.2.6-py3-none-any.whl",
+              "size": 83610,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl"
+            },
+            {
+              "name": "writehawk-0.2.6.tar.gz",
+              "size": 84745,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6.tar.gz"
+            },
+            {
+              "name": "writehawk-v0.2.6-bundle.zip",
+              "size": 169513,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-v0.2.6-bundle.zip"
+            }
+          ]
+        },
         {
           "tag": "v0.2.5",
           "name": "writehawk 0.2.5",
