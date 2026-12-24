@@ -74,6 +74,23 @@ Everything is read only except `fix --apply`, `rollback --apply` and
 Nothing is changed without an explicit request, the prior state is recorded
 before the change, and every change can be undone from that record.
 
+## Releases and this repository
+
+- Every release lists the SHA-256 of its files. Compare it with your download.
+- The main branch and the release tags are protected.
+- GitHub scans for secrets and refuses a push that contains one.
+- Workflows run with read access only and use only actions made by GitHub.
+
+## Changes since 24 November 2026
+
+- 24 November, 0.2.2: the Btrfs rule no longer offers a workaround it cannot
+  apply.
+- 25 and 26 November, 0.2.3: calls to system programs have a time limit.
+- 26 November: private vulnerability reports, branch and tag protection, and
+  alerts for outdated actions were switched on.
+- 26 November, 0.2.4: `selftest` names root-owned Linux programs correctly. The
+  check itself was right.
+
 ## In scope
 
 - Anything that lets a standard user gain privilege through an elevated run of

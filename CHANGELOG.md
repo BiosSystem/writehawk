@@ -9,6 +9,9 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 - The project site has a [Help section](https://biossystem.github.io/writehawk/help/)
   with articles for users, administrators and scripts, and a search.
+- [HISTORY.md](HISTORY.md) says what was done and decided, by date, including the
+  work on the project site.
+- [SECURITY.md](SECURITY.md) lists the controls on releases and this repository.
 
 ## [0.2.5] - 2026-12-24
 
