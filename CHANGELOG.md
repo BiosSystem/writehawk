@@ -13,6 +13,22 @@ Versions follow [Semantic Versioning](https://semver.org/).
   work on the project site.
 - [SECURITY.md](SECURITY.md) lists the controls on releases and this repository.
 
+## [0.2.6] - 2026-12-24
+
+### Fixed
+
+- `watch install` said the scheduled report was set up when writehawk ran from
+  the downloaded file, as on a NAS, but the report never ran. It now schedules
+  a copy in `/var/lib/writehawk` that only root can change, and `watch remove`
+  deletes the copy. If you set up the report on such a system before, run
+  `watch install` once more.
+- `watch install` starts writehawk once the way the scheduler will. When that
+  fails, it schedules nothing and says what to do.
+- A relative `--out` path is stored in full, so the report lands where you
+  asked for it.
+- On Linux, a rollback that leaves a changed value alone names the file and
+  setting instead of a registry-style path.
+
 ## [0.2.5] - 2026-12-24
 
 ### Added

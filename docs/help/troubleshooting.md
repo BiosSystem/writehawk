@@ -40,7 +40,8 @@ Start with `writehawk selftest`. It tests each part and prints PASS, FAIL or SKI
 ## The scheduled report has no new date
 
 - `writehawk watch status` says whether it is set up.
-- If you run writehawk from the downloaded file, `watch install` does not work in version {{ site.version }}. Use the cron line in [Get a report on a schedule](scheduled-report.md).
+- "Nothing was scheduled" means the scheduler could not start writehawk. Install it with `pip` from an administrator or root terminal, or run it from the [downloaded file](check-linux-nas.md) on Linux, then try again.
+- If you set it up with version 0.2.5 or older from the downloaded file, run `watch install` again. See [Get a report on a schedule](scheduled-report.md).
 - On Windows, open **Task Scheduler** and look at **writehawk report** and its last result.
 
 ## probe stops

@@ -27,7 +27,7 @@ Records of changes you made stay where they are, so you can still undo them.
 
 ## Update on Linux or a NAS
 
-Download the new file as in [Check Linux or a NAS](check-linux-nas.md), use its name in your commands, and delete the old file.
+Download the new file as in [Check Linux or a NAS](check-linux-nas.md), use its name in your commands, and delete the old file. If you use the [scheduled report](scheduled-report.md), run `watch install` again.
 
 ## Remove it
 

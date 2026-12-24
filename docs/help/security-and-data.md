@@ -27,7 +27,7 @@ Only with `--apply`, and only for a rule you name:
 - On Windows: one registry value for the NVIDIA rule, and the start type of one AMD service.
 - On Linux: the three files listed in [Linux and NAS settings](linux-settings.md).
 - `--now` also stops or restarts the one service the rule names. writehawk refuses if that service runs in a protected process.
-- `watch install` adds one scheduled task or cron entry.
+- `watch install` adds one scheduled task or cron entry. On Linux, when writehawk runs from the downloaded file, it also keeps a copy in `/var/lib/writehawk` that only root can change.
 
 ## What it stores
 

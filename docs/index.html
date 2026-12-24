@@ -298,7 +298,7 @@
   <div class="wrap">
     <div>
       <div class="eyebrow">
-        <span class="tag new">Version 0.2.5</span>
+        <span class="tag new">Version 0.2.6</span>
         <span class="tag">Free and open source</span>
         <span class="tag">Windows 10 and 11</span>
         <span class="tag">Linux and NAS (preview)</span>
@@ -322,7 +322,7 @@
     </div>
     <div>
       <div class="out tall" role="region" aria-label="Example result">
-        <div class="out-head"><i></i><i></i><i></i><b>writehawk 0.2.5 output for an affected NVIDIA driver</b><button type="button" class="replay" id="hero-replay" hidden>Replay</button></div>
+        <div class="out-head"><i></i><i></i><i></i><b>writehawk 0.2.6 output for an affected NVIDIA driver</b><button type="button" class="replay" id="hero-replay" hidden>Replay</button></div>
         <pre id="hero-out"><span class="t-dim">&gt;</span> <span class="t-cmd">python -m writehawk scan</span>
 <span class="t-dim">Looking at the graphics cards ... 1 found</span>
 <span class="t-dim">Watching for disk writes</span>  ████████████████████████  <span class="t-ok">done</span>
@@ -428,7 +428,7 @@ unknown rewrite loops: not checked, the file trace needs an elevated terminal
         <div>
           <h3>Install writehawk</h3>
           <p>Click <b>Copy</b>, click inside the PowerShell window, press <kbd>Ctrl</kbd>+<kbd>V</kbd> to paste, and press <kbd>Enter</kbd>.</p>
-          <div class="copy"><code id="cmd-install">python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.5/writehawk-0.2.5-py3-none-any.whl</code><button type="button" data-copy="cmd-install">Copy</button></div>
+          <div class="copy"><code id="cmd-install">python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl</code><button type="button" data-copy="cmd-install">Copy</button></div>
           <p class="small">This downloads writehawk from its GitHub release page. It takes a few seconds.</p>
         </div>
       </li>
@@ -449,9 +449,9 @@ unknown rewrite loops: not checked, the file trace needs an elevated terminal
       <summary>Linux or a NAS (preview)</summary>
       <div class="body">
         <p>You need Python 3.11 or newer and a terminal (on a NAS, usually through SSH). Nothing has to be installed: writehawk runs straight from the downloaded file, which also works on systems without <code>pip</code>, such as UGREEN UGOS. These commands download it and run the check; the last line is the full check as root:</p>
-        <div class="copy"><code id="cmd-linux">curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.5/writehawk-0.2.5-py3-none-any.whl
-PYTHONPATH=$PWD/writehawk-0.2.5-py3-none-any.whl python3 -m writehawk scan
-sudo env PYTHONPATH=$PWD/writehawk-0.2.5-py3-none-any.whl python3 -m writehawk scan</code><button type="button" data-copy="cmd-linux">Copy</button></div>
+        <div class="copy"><code id="cmd-linux">curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl
+PYTHONPATH=$PWD/writehawk-0.2.6-py3-none-any.whl python3 -m writehawk scan
+sudo env PYTHONPATH=$PWD/writehawk-0.2.6-py3-none-any.whl python3 -m writehawk scan</code><button type="button" data-copy="cmd-linux">Copy</button></div>
         <p class="small">Tested on a UGREEN NAS with UGOS Pro and in Linux containers. Other NAS systems have not run it yet.</p>
       </div>
     </details>
@@ -556,7 +556,7 @@ sudo env PYTHONPATH=$PWD/writehawk-0.2.5-py3-none-any.whl python3 -m writehawk s
   <div class="wrap">
     <div class="kicker">For technical readers</div>
     <h2>Details</h2>
-    <p class="intro">Commands, sample output and how the measurement works. None of this is needed for the check above. Every sample is printed by the real 0.2.5 program; the hardware, drivers and files in it are examples.</p>
+    <p class="intro">Commands, sample output and how the measurement works. None of this is needed for the check above. Every sample is printed by the real 0.2.6 program; the hardware, drivers and files in it are examples.</p>
 
     <details class="more">
       <summary>All commands</summary>
@@ -747,11 +747,11 @@ ratio = bytes written / distinct bytes covered; flushed = cache writes to the fi
       <p style="margin-top: 12px;">Made by <a href="https://github.com/BiosSystem">BiosSystem</a>. Free software under the MIT license. Not affiliated with NVIDIA, AMD or Microsoft.</p>
     </div>
     <div>
-      <h4>Download 0.2.5</h4>
+      <h4>Download 0.2.6</h4>
       <ul>
-        <li><a href="https://github.com/BiosSystem/writehawk/releases/download/v0.2.5/writehawk-0.2.5-py3-none-any.whl">Program (.whl)</a></li>
-        <li><a href="https://github.com/BiosSystem/writehawk/releases/download/v0.2.5/writehawk-0.2.5.tar.gz">Source code (.tar.gz)</a></li>
-        <li><a href="https://github.com/BiosSystem/writehawk/releases/download/v0.2.5/writehawk-v0.2.5-bundle.zip">Offline bundle (.zip)</a></li>
+        <li><a href="https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl">Program (.whl)</a></li>
+        <li><a href="https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6.tar.gz">Source code (.tar.gz)</a></li>
+        <li><a href="https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-v0.2.6-bundle.zip">Offline bundle (.zip)</a></li>
       </ul>
     </div>
     <div>

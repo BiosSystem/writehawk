@@ -9,12 +9,6 @@ updated: 2026-12-24
 ---
 The scheduled report runs the full check for 60 seconds and writes the result to a file. It never applies a workaround and sends nothing.
 
-## Before you start
-
-writehawk must be installed with `pip`, as in [Check a Windows PC](check-windows.md).
-
-> If you run writehawk from the downloaded file, as on UGOS, do not use `watch install`. Version {{ site.version }} says the report is installed, but the scheduled job cannot find the program. Use the cron line below.
-
 ## Set it up
 
 1. Open PowerShell with **Run as administrator**, or a root shell on Linux.
@@ -34,14 +28,17 @@ The report is written to `%ProgramData%\writehawk\report.json` on Windows and `/
 
 ## On a NAS that runs the downloaded file
 
-1. Put the file where it can stay, for example `/opt/writehawk`.
-2. As root, create `/etc/cron.d/writehawk-report` with this one line:
+The same command works. Run it from the folder that holds the file:
 
-   ```text
-   0 */6 * * * root PYTHONPATH=/opt/writehawk/writehawk-{{ site.version }}-py3-none-any.whl python3 -m writehawk report --seconds 60 --out /var/lib/writehawk/report.json
-   ```
+```sh
+sudo env PYTHONPATH=$PWD/writehawk-{{ site.version }}-py3-none-any.whl python3 -m writehawk watch install
+```
 
-Some NAS systems replace files in `/etc` during an update, so check it afterwards.
+writehawk puts a copy of itself in `/var/lib/writehawk` and schedules that copy, so you can delete the download.
+
+- After an update, run the command again. The schedule keeps using the old copy until then.
+- If you set up the report with version 0.2.5 or older this way, it never ran. The command replaces it.
+- Some NAS systems replace files in `/etc` during an update. Run `writehawk watch status` afterwards.
 
 ## Check that it worked
 
@@ -53,7 +50,7 @@ Some NAS systems replace files in `/etc` during an update, so check it afterward
 writehawk watch remove
 ```
 
-The last report stays. Delete the file if you do not need it.
+This also deletes the copy that a NAS uses. The last report stays. Delete the file if you do not need it.
 
 ## Questions
 
