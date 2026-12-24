@@ -6,9 +6,9 @@
 
 Made by [BiosSystem](https://github.com/BiosSystem)
 
-[Project page](https://biossystem.github.io/writehawk/) ·
+[Project page](https://bios-system.net/s/repo-writehawk-page) ·
 [Download 0.2.6](https://github.com/BiosSystem/writehawk/releases/tag/v0.2.6) ·
-[Help](https://biossystem.github.io/writehawk/help/) ·
+[Help](https://bios-system.net/s/repo-writehawk-help) ·
 [Changelog](CHANGELOG.md) ·
 [History](HISTORY.md) ·
 [Security](SECURITY.md)
@@ -27,7 +27,7 @@ file that keeps being rewritten, and says what to do in plain words.
 - Changes nothing unless you ask, and every change can be undone.
 - Makes no internet connections and does not read what is inside your files.
 
-The [project page](https://biossystem.github.io/writehawk/) has a step by step
+The [project page](https://bios-system.net/s/repo-writehawk-page) has a step by step
 guide for people who have never used a command line.
 
 ## Check a Windows PC
@@ -164,6 +164,12 @@ report, then `python -m pip uninstall writehawk`. Delete
 
 On Windows 10, Linux or a NAS? Run `writehawk selftest` and
 [share what it prints](https://github.com/BiosSystem/writehawk/issues/new?template=test-report.yml).
+
+## More from Bios System
+
+[Bios System](https://bios-system.net/s/repo-writehawk-site) also makes Hallpazz (production access that ends by itself),
+Mergepazz (pull request reviews on your own servers, coming soon), Workspace Manager
+(desks, rooms and parking on one floor plan) and Sniplink (short links and QR codes).
 
 ## License
 
