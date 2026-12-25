@@ -5,6 +5,16 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.7] - 2026-12-25
+
+### Fixed
+
+- An NVIDIA driver 621.35 no longer reads FIXED. NVIDIA's release notes list the
+  fix in 621.40, and users reported that the writes went on after the 621.35
+  hotfix. If you stopped at 621.35, install 621.40 or newer.
+- The AMD rule names the fixed version per card series, including 26.12.1 for
+  RX 400, RX 500, RX Vega and Radeon VII.
+
 ### Documentation
 
 - The project site has a [Help section](https://biossystem.github.io/writehawk/help/)

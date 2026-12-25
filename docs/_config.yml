@@ -2,8 +2,8 @@
 # plain HTML without front matter and are copied as they are.
 title: writehawk
 site_url: https://biossystem.github.io/writehawk
-version: "0.2.6"
-wheel: https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl
+version: "0.2.7"
+wheel: https://github.com/BiosSystem/writehawk/releases/download/v0.2.7/writehawk-0.2.7-py3-none-any.whl
 kramdown:
   smart_quotes: ["apos", "apos", "quot", "quot"]
   typographic_symbols:

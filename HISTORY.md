@@ -38,7 +38,7 @@ Tried and not reached:
 - No Windows 10 PC was available. Windows Sandbox only offers the version of
   the PC it runs on.
 
-## December 2026: checked claims, Help, 0.2.5 and 0.2.6
+## December 2026: checked claims, Help, 0.2.5 to 0.2.7
 
 - 6 December: the [releases archive](https://biossystem.github.io/writehawk/releases/)
   (#17).
@@ -55,3 +55,6 @@ Tried and not reached:
   report never ran when writehawk was started from the downloaded file. Letting
   the schedule use the download itself was dropped, because root would then run
   a file that a normal user can replace. It uses a copy only root can change.
+- 25 December: 0.2.7. The driver versions in the rules were compared with the
+  vendors' own release notes. NVIDIA lists the fix in 621.40, not in the hotfix
+  621.35 that the rule named, and AMD had fixed older cards in 26.12.1.
