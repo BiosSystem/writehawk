@@ -5,6 +5,12 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Documentation
+
+- The README says who makes writehawk and links the other Bios System products
+  (#29).
+- This file lists the work on the project site under the version it came with.
+
 ## [0.2.7] - 2026-12-25
 
 ### Fixed
@@ -20,7 +26,7 @@ Versions follow [Semantic Versioning](https://semver.org/).
 - The project site has a [Help section](https://biossystem.github.io/writehawk/help/)
   with articles for users, administrators and scripts, and a search.
 - [HISTORY.md](HISTORY.md) says what was done and decided, by date, including the
-  work on the project site.
+  work on the project site (#25).
 - [SECURITY.md](SECURITY.md) lists the controls on releases and this repository.
 
 ## [0.2.6] - 2026-12-24
@@ -54,6 +60,13 @@ Versions follow [Semantic Versioning](https://semver.org/).
 - On Linux, a file another program had open before the check started could be
   listed under the name of a file writehawk itself had open.
 
+### Documentation
+
+- The [releases archive](https://biossystem.github.io/writehawk/releases/) lists every
+  version with its files (#17).
+- Statements on the project page and in the archive that the program did not meet
+  were corrected, among them macOS support, which does not exist (#19).
+
 ## [0.2.4] - 2026-11-26
 
 Found by the first run on a real NAS (UGREEN, UGOS Pro).
@@ -72,6 +85,11 @@ Found by the first run on a real NAS (UGREEN, UGOS Pro).
   have. writehawk now runs straight from the downloaded file, with nothing to
   install.
 
+### Documentation
+
+- The example on the project page replays a check step by step, as the program
+  shows it (#14).
+
 ## [0.2.3] - 2026-11-26
 
 ### Fixed
@@ -83,7 +101,12 @@ Found by the first run on a real NAS (UGREEN, UGOS Pro).
   gives up after 5 and 20 seconds and reports an error, instead of waiting
   forever.
 
-## [0.2.2] - 2026-11-24
+### Documentation
+
+- The project page is written for people who have never used a command line
+  (#12).
+
+## [0.2.2] - 2026-11-25
 
 ### Fixed
 

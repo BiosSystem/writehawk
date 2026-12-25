@@ -54,7 +54,10 @@ Tried and not reached:
 - 24 December: 0.2.6. Writing the Help articles showed that the scheduled
   report never ran when writehawk was started from the downloaded file. Letting
   the schedule use the download itself was dropped, because root would then run
-  a file that a normal user can replace. It uses a copy only root can change.
+  a file that a normal user can replace. It uses a copy only root can change
+  (#27).
+- 24 December: this history and the list of controls in the security policy
+  (#25). The README got a section about Bios System (#29).
 - 25 December: 0.2.7. The driver versions in the rules were compared with the
   vendors' own release notes. NVIDIA lists the fix in 621.40, not in the hotfix
-  621.35 that the rule named, and AMD had fixed older cards in 26.12.1.
+  621.35 that the rule named, and AMD had fixed older cards in 26.12.1 (#31).
