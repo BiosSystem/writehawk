@@ -38,7 +38,7 @@ Tried and not reached:
 - No Windows 10 PC was available. Windows Sandbox only offers the version of
   the PC it runs on.
 
-## December 2026: checked claims, Help, 0.2.5 to 0.2.7
+## December 2026: checked claims, Help, 0.2.5 to 0.2.8
 
 - 6 December: the [releases archive](https://biossystem.github.io/writehawk/releases/)
   (#17).
@@ -61,3 +61,8 @@ Tried and not reached:
 - 25 December: 0.2.7. The driver versions in the rules were compared with the
   vendors' own release notes. NVIDIA lists the fix in 621.40, not in the hotfix
   621.35 that the rule named, and AMD had fixed older cards in 26.12.1 (#31).
+- 25 December: 0.2.8. Version 0.2.7 ran as root on a throwaway Ubuntu machine with
+  Btrfs, Docker and cron. That showed that `--now` never worked on Linux. Reading
+  the code behind it found that undoing the Docker setting dropped later edits of
+  the file. Seeing the NOCOW mark on single Btrfs folders was dropped: one missed
+  folder would make the rule read FIXED wrongly (#34).

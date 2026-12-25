@@ -5,7 +5,7 @@ section: For scripts and several computers
 title: All commands
 description: Look up every command and option, with its default.
 who: Everyone. Commands marked with a star need administrator rights or root.
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 Type `writehawk <command>`. If that is not found, `python -m writehawk <command>` does the same. `writehawk <command> --help` prints this information too.
 
@@ -25,7 +25,7 @@ Type `writehawk <command>`. If that is not found, `python -m writehawk <command>
 
 | Command | What it does | Options |
 |---|---|---|
-| `fix <rule>` | Shows what a workaround would change | `--apply` * makes the change, `--now` also restarts or stops the service |
+| `fix <rule>` | Shows what a workaround would change | `--apply` * makes the change, `--now` also restarts or stops the service (Windows only) |
 | `rollback [entry]` | Shows how a change is undone; the newest one if you name none | `--apply` * undoes it, `--force` also overwrites values changed since |
 | `status` | Lists changes made with writehawk | None |
 | `watch install` * | Sets up the scheduled report | `--hours` 1 to 23 (6), `--out` file |

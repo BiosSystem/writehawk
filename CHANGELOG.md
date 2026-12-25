@@ -5,8 +5,23 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.8] - 2026-12-25
+
+### Fixed
+
+- Undoing the Docker log limit put the whole old `daemon.json` back, so anything
+  added to the file after the fix was lost. Later edits now stay, and only the
+  settings writehawk made are taken out.
+- A `daemon.json` that is not valid JSON is left alone. The fix used to replace it
+  with a file that held only the limit, keeping the old text in a backup.
+- `fix` on Linux offered `--now` and then always refused it. writehawk does not
+  restart Docker or the journal, because that can stop containers. It now prints
+  the command to run instead.
+- Docker set to another log driver, such as syslog, no longer reads EXPOSED.
+
 ### Documentation
 
+- The table of tests has the runs on a real Ubuntu machine (#34).
 - The README says who makes writehawk and links the other Bios System products
   (#29).
 - This file lists the work on the project site under the version it came with.
