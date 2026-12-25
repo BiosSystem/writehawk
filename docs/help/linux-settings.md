@@ -5,7 +5,7 @@ section: For administrators
 title: Linux and NAS settings
 description: Decide which of the four recommended settings fit your system, and set or undo them.
 who: Everyone can look. Changing a setting needs root.
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 On Linux and NAS systems writehawk checks settings, not drivers. EXPOSED means the recommended setting is missing. It does not mean something is broken.
 
@@ -28,7 +28,7 @@ A limit you have set yourself counts. If the journal is capped at 400 MB, writeh
 
 2. Check that nothing else manages the file. The settings program of a NAS may write its own version of `daemon.json`.
 
-   > With `--now`, the Docker rule restarts Docker, and containers may stop for a moment. Without it, the limit starts when Docker next starts.
+   > The limit starts when Docker next starts. writehawk does not restart Docker, because that can stop your containers. When it suits you, run `systemctl restart docker` as root.
 
 3. Apply it as root:
 
@@ -44,7 +44,7 @@ Docker uses the limit for containers created after the change. Existing containe
 
 ## Undo it
 
-`writehawk rollback` shows what would be restored, and `writehawk rollback --apply` does it. After undoing the swap setting, the running system keeps the value 10 until the next restart.
+`writehawk rollback` shows what would be restored, and `writehawk rollback --apply` does it. If you changed `daemon.json` after the fix, your changes stay and only the limit is taken out. After undoing the swap setting, the running system keeps the value 10 until the next restart.
 
 ## Databases on Btrfs
 
@@ -66,7 +66,7 @@ The rule reads **FIXED**, and `writehawk status` shows the setting as **still se
 
 **Why is the log still being written after I set a limit?** The limit caps the size. It does not stop the logging.
 
-**Has this been tried on real systems?** The Docker and journal settings were applied and undone against the real services in containers. The swap setting has not been applied in a test yet.
+**Has this been tried on real systems?** All three settings were applied and undone as root on an Ubuntu machine, and the Btrfs steps were followed there with a real database. No NAS has had them applied yet.
 
 ## Related
 

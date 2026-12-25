@@ -55,12 +55,13 @@ Everything is read only except `fix --apply`, `rollback --apply` and
   anything: `%ProgramData%\writehawk\ledger` on Windows,
   `/var/lib/writehawk/ledger` on Linux. Without `--apply` it only prints what it
   would do. With `--now` it also stops or restarts the one service the rule
-  names.
+  names. This works on Windows only; on Linux writehawk restarts no service.
 - On Linux the only files a fix writes are `/etc/docker/daemon.json` (log
   size limit), `/etc/systemd/journald.conf.d/writehawk.conf` (journal size
   limit) and `/etc/sysctl.d/99-writehawk-swappiness.conf`. The swap fix also
   sets `/proc/sys/vm/swappiness` for the running system. The Btrfs rule changes
-  nothing: it prints the steps to do by hand.
+  nothing: it prints the steps to do by hand. A `daemon.json` that is not valid
+  JSON is left alone.
 - `rollback --apply` restores the prior state from the ledger. It does not
   touch a value that something else has changed since, unless `--force`.
 - `watch install` registers one scheduled task on Windows, which runs

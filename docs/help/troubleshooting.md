@@ -5,7 +5,7 @@ section: Troubleshooting and questions
 title: Troubleshooting
 description: Find the message you see and what helps.
 who: Everyone.
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 Start with `writehawk selftest`. It tests each part and prints PASS, FAIL or SKIP. Skipped trace checks are normal without administrator rights.
 
@@ -27,6 +27,8 @@ Start with `writehawk selftest`. It tests each part and prints PASS, FAIL or SKI
 | there is nothing to work around | You have the fix. Nothing to do |
 | the workaround is not offered on this machine | The AMD card drives a screen. [Update the driver](nvidia-amd.md) |
 | protected or could not be identified | Apply without `--now`, then restart the computer |
+| On Linux writehawk does not restart services | Apply without `--now`, then run the `systemctl restart` command it prints |
+| could not be read as JSON | Docker's `daemon.json` has a mistake in it. Correct the file, then try again |
 | No ledger entry to roll back | No change is left to undo |
 
 ## The result looks wrong
