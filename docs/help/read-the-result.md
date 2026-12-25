@@ -5,14 +5,14 @@ section: For users
 title: Understand the result
 description: Know what each word in the result means and whether you need to act.
 who: Everyone.
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 A result has three parts: one block per known problem, a line about other rewrite loops, and a summary.
 
 ```text
 nvidia-nvtopps-log-rewrite: EXPOSED
   NVIDIA display container rewrites its log file without pause
-  NVIDIA GeForce RTX 4080: driver 621.24 (affected from 621.14, fixed in 621.35)
+  NVIDIA GeForce RTX 4080: driver 621.24 (affected from 621.14, fixed in 621.40)
 ...
 unknown rewrite loops: not checked, the file trace needs an elevated terminal
 

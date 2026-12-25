@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:00:00Z",
+  "generated_at": "2026-12-25T00:00:00Z",
   "products": [
     {
       "id": "writehawk",
@@ -13,11 +13,11 @@
         "blocks": [
           {
             "title": "Windows (PowerShell)",
-            "cmd": "python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl\npython -m writehawk scan"
+            "cmd": "python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.7/writehawk-0.2.7-py3-none-any.whl\npython -m writehawk scan"
           },
           {
             "title": "Linux and NAS (no install needed)",
-            "cmd": "curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl\nPYTHONPATH=$PWD/writehawk-0.2.6-py3-none-any.whl python3 -m writehawk scan"
+            "cmd": "curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.7/writehawk-0.2.7-py3-none-any.whl\nPYTHONPATH=$PWD/writehawk-0.2.7-py3-none-any.whl python3 -m writehawk scan"
           },
           {
             "title": "Check this machine",
@@ -26,6 +26,30 @@
         ]
       },
       "releases": [
+        {
+          "tag": "v0.2.7",
+          "name": "writehawk 0.2.7",
+          "date": "2026-12-25",
+          "url": "https://github.com/BiosSystem/writehawk/releases/tag/v0.2.7",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "writehawk-0.2.7-py3-none-any.whl",
+              "size": 83617,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.7/writehawk-0.2.7-py3-none-any.whl"
+            },
+            {
+              "name": "writehawk-0.2.7.tar.gz",
+              "size": 84767,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.7/writehawk-0.2.7.tar.gz"
+            },
+            {
+              "name": "writehawk-v0.2.7-bundle.zip",
+              "size": 169771,
+              "url": "https://github.com/BiosSystem/writehawk/releases/download/v0.2.7/writehawk-v0.2.7-bundle.zip"
+            }
+          ]
+        },
         {
           "tag": "v0.2.6",
           "name": "writehawk 0.2.6",

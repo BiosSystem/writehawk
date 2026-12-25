@@ -7,7 +7,7 @@
 Made by [BiosSystem](https://github.com/BiosSystem)
 
 [Project page](https://bios-system.net/s/repo-writehawk-page) ·
-[Download 0.2.6](https://github.com/BiosSystem/writehawk/releases/tag/v0.2.6) ·
+[Download 0.2.7](https://github.com/BiosSystem/writehawk/releases/tag/v0.2.7) ·
 [Help](https://bios-system.net/s/repo-writehawk-help) ·
 [Changelog](CHANGELOG.md) ·
 [History](HISTORY.md) ·
@@ -39,7 +39,7 @@ guide for people who have never used a command line.
 2. Open PowerShell and install writehawk:
 
    ```powershell
-   python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl
+   python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.7/writehawk-0.2.7-py3-none-any.whl
    ```
 
 3. Run the check. It watches for about 20 seconds and changes nothing:
@@ -57,14 +57,14 @@ nothing to install. This also works where `pip` is missing, as on UGREEN UGOS.
 The last line is the full check as root:
 
 ```sh
-curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.6/writehawk-0.2.6-py3-none-any.whl
-PYTHONPATH=$PWD/writehawk-0.2.6-py3-none-any.whl python3 -m writehawk scan
-sudo env PYTHONPATH=$PWD/writehawk-0.2.6-py3-none-any.whl python3 -m writehawk scan
+curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.7/writehawk-0.2.7-py3-none-any.whl
+PYTHONPATH=$PWD/writehawk-0.2.7-py3-none-any.whl python3 -m writehawk scan
+sudo env PYTHONPATH=$PWD/writehawk-0.2.7-py3-none-any.whl python3 -m writehawk scan
 ```
 
 ## Example
 
-Output of writehawk 0.2.6 for a PC with the affected NVIDIA driver (the
+Output of writehawk 0.2.7 for a PC with the affected NVIDIA driver (the
 graphics card is an example, source links are left out):
 
 ```text
@@ -75,11 +75,11 @@ Checking 2 known problems ... done
 
 nvidia-nvtopps-log-rewrite: EXPOSED
   NVIDIA display container rewrites its log file without pause
-  NVIDIA GeForce RTX 4080: driver 621.24 (affected from 621.14, fixed in 621.35)
-  note: 621.35 is a hotfix driver based on 621.24, for Windows 10 and 11.
+  NVIDIA GeForce RTX 4080: driver 621.24 (affected from 621.14, fixed in 621.40)
+  note: NVIDIA's release notes list the fix in 621.40, a regular driver for Windows 10 and 11. The hotfix 621.35 came first, but users reported that the writes went on after it.
   workaround: available, not documented by the vendor. Stops the container from loading the plugin that writes the log. NVIDIA does not document this value. It was seen to stop the writes on one affected machine.
   why the fix may not have reached this machine:
-    - The fix is a hotfix driver. NVIDIA publishes hotfix drivers as a separate download from its support site and folds them into the next regular driver; no report shows the NVIDIA app or Windows Update offering this one. It has to be downloaded and installed by hand.
+    - 621.40 came out on 2026-11-24. A machine that has not installed a regular driver since then, or that stopped at the hotfix 621.35, does not have the fix.
 
 amd-eeu-dump-files: NOT APPLICABLE
   AMD External Events Utility writes dump files while idle
@@ -106,8 +106,8 @@ Summary: your graphics driver has 1 known problem. Update it to the version name
 
 | Rule | Where | Fix |
 |---|---|---|
-| `nvidia-nvtopps-log-rewrite` | Windows, NVIDIA drivers 621.14 to 621.24 | Hotfix driver 621.35, or `writehawk fix` |
-| `amd-eeu-dump-files` | Windows, AMD External Events Utility | Adrenalin 26.11.2, or `writehawk fix` |
+| `nvidia-nvtopps-log-rewrite` | Windows, NVIDIA drivers 621.14 to 621.35 | Driver 621.40, or `writehawk fix` |
+| `amd-eeu-dump-files` | Windows, AMD External Events Utility | Adrenalin 26.11.2 (26.12.1 for RX 400, RX 500, Vega and Radeon VII), or `writehawk fix` |
 | `linux-docker-json-log-limit` | Docker without a log size limit | `max-size 10m`, `max-file 3` in `/etc/docker/daemon.json` |
 | `linux-journald-flash-cap` | systemd journal without a size limit | `SystemMaxUse=64M`, `RuntimeMaxUse=32M` in a journald drop-in |
 | `linux-ssd-swappiness` | `vm.swappiness` above 10 | `vm.swappiness = 10` in `/etc/sysctl.d` |
