@@ -72,6 +72,19 @@ Everything is read only except `fix --apply`, `rollback --apply` and
   root's schedule never runs a file a standard user can replace. It changes
   nothing else. `watch remove` deletes the entry and the copy.
 
+### Trusting
+
+- writehawk's own folders can be changed by administrators only. One that
+  somebody else made, or a link in its place, is refused.
+- `rollback` ignores a record that somebody without administrator rights could
+  have written. A folder given with `--ledger-dir` is your own choice and is not
+  checked.
+- `watch install` refuses a Python, a copy of writehawk or a report folder that
+  a standard user can change.
+- Every local user can read the scheduled report and the records of changes.
+- Do not start `python -m writehawk` as administrator from a folder that others
+  can write to: Python looks for modules in the current folder first.
+
 ## Rules for future changes
 
 Nothing is changed without an explicit request, the prior state is recorded

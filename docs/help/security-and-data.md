@@ -5,7 +5,7 @@ section: Security and data
 title: Security and data
 description: Know what writehawk reads, what it can change, what it stores and who can see it.
 who: Everyone.
-updated: 2026-12-25
+updated: 2026-12-31
 ---
 The full list is in the [security policy](https://github.com/BiosSystem/writehawk/blob/master/SECURITY.md). This is the short version.
 
@@ -27,7 +27,7 @@ Only with `--apply`, and only for a rule you name:
 - On Windows: one registry value for the NVIDIA rule, and the start type of one AMD service.
 - On Linux: the three files listed in [Linux and NAS settings](linux-settings.md).
 - `--now` also stops or restarts the one service the rule names. writehawk refuses if that service runs in a protected process. This works on Windows only.
-- `watch install` adds one scheduled task or cron entry. On Linux, when writehawk runs from the downloaded file, it also keeps a copy in `/var/lib/writehawk` that only root can change.
+- `watch install` adds one scheduled task or cron entry. On Linux, when writehawk runs from the downloaded file, it also keeps a copy in `/var/lib/writehawk` that only root can change. It refuses a Python that a standard user can change, because the job runs with full rights.
 
 ## What it stores
 
@@ -41,7 +41,7 @@ A check on its own stores nothing. The full check writes one small test file int
 
 ## Who can see it
 
-People who can open those folders on the computer. writehawk makes no network connection, has no account and collects no statistics.
+Every user of the computer can read those folders. Only administrators can change them. writehawk makes no network connection, has no account and collects no statistics.
 
 > Read a report before you share it. File paths can contain a user name.
 

@@ -7,7 +7,7 @@
 Made by [BiosSystem](https://github.com/BiosSystem)
 
 [Project page](https://snipli.fyi/repo-writehawk-page) ·
-[Download 0.2.8](https://github.com/BiosSystem/writehawk/releases/tag/v0.2.8) ·
+[Download 0.2.9](https://github.com/BiosSystem/writehawk/releases/tag/v0.2.9) ·
 [Help](https://snipli.fyi/repo-writehawk-help) ·
 [Changelog](CHANGELOG.md) ·
 [History](HISTORY.md) ·
@@ -39,7 +39,7 @@ guide for people who have never used a command line.
 2. Open PowerShell and install writehawk:
 
    ```powershell
-   python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.8/writehawk-0.2.8-py3-none-any.whl
+   python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.9/writehawk-0.2.9-py3-none-any.whl
    ```
 
 3. Run the check. It watches for about 20 seconds and changes nothing:
@@ -57,14 +57,14 @@ nothing to install. This also works where `pip` is missing, as on UGREEN UGOS.
 The last line is the full check as root:
 
 ```sh
-curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.8/writehawk-0.2.8-py3-none-any.whl
-PYTHONPATH=$PWD/writehawk-0.2.8-py3-none-any.whl python3 -m writehawk scan
-sudo env PYTHONPATH=$PWD/writehawk-0.2.8-py3-none-any.whl python3 -m writehawk scan
+curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.9/writehawk-0.2.9-py3-none-any.whl
+PYTHONPATH=$PWD/writehawk-0.2.9-py3-none-any.whl python3 -m writehawk scan
+sudo env PYTHONPATH=$PWD/writehawk-0.2.9-py3-none-any.whl python3 -m writehawk scan
 ```
 
 ## Example
 
-Output of writehawk 0.2.8 for a PC with the affected NVIDIA driver (the
+Output of writehawk 0.2.9 for a PC with the affected NVIDIA driver (the
 graphics card is an example, source links are left out):
 
 ```text

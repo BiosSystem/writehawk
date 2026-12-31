@@ -38,7 +38,7 @@ Tried and not reached:
 - No Windows 10 PC was available. Windows Sandbox only offers the version of
   the PC it runs on.
 
-## December 2026: checked claims, Help, 0.2.5 to 0.2.8
+## December 2026: checked claims, Help, 0.2.5 to 0.2.9
 
 - 6 December: the [releases archive](https://biossystem.github.io/writehawk/releases/)
   (#17).
@@ -66,3 +66,8 @@ Tried and not reached:
   the code behind it found that undoing the Docker setting dropped later edits of
   the file. Seeing the NOCOW mark on single Btrfs folders was dropped: one missed
   folder would make the rule read FIXED wrongly (#34).
+- 31 December: 0.2.9. Every feature was run again and the code was read as an
+  attacker would. A standard user on the same PC could plant a record that an
+  administrator's undo carried out, and the scheduled report could run a Python
+  that such a user can replace. Both are fixed. Version 0.2.8 ran as root on an
+  Ubuntu machine with Docker running, which had been missing.

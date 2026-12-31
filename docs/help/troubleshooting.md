@@ -5,7 +5,7 @@ section: Troubleshooting and questions
 title: Troubleshooting
 description: Find the message you see and what helps.
 who: Everyone.
-updated: 2026-12-25
+updated: 2026-12-31
 ---
 Start with `writehawk selftest`. It tests each part and prints PASS, FAIL or SKIP. Skipped trace checks are normal without administrator rights.
 
@@ -29,6 +29,8 @@ Start with `writehawk selftest`. It tests each part and prints PASS, FAIL or SKI
 | protected or could not be identified | Apply without `--now`, then restart the computer |
 | On Linux writehawk does not restart services | Apply without `--now`, then run the `systemctl restart` command it prints |
 | could not be read as JSON | Docker's `daemon.json` has a mistake in it. Correct the file, then try again |
+| somebody who is not an administrator | Another account made writehawk's folder or wrote a record in it. Look at what is in the folder, delete it if it is not yours, then try again |
+| can be changed without administrator rights | The scheduled report needs a Python installed for all users. See [Get a report on a schedule](scheduled-report.md) |
 | No ledger entry to roll back | No change is left to undo |
 
 ## The result looks wrong
@@ -42,7 +44,7 @@ Start with `writehawk selftest`. It tests each part and prints PASS, FAIL or SKI
 ## The scheduled report has no new date
 
 - `writehawk watch status` says whether it is set up.
-- "Nothing was scheduled" means the scheduler could not start writehawk. Install it with `pip` from an administrator or root terminal, or run it from the [downloaded file](check-linux-nas.md) on Linux, then try again.
+- "Nothing was scheduled" is followed by the reason. If the scheduler could not start writehawk, install it with `pip` from an administrator or root terminal, or run it from the [downloaded file](check-linux-nas.md) on Linux, then try again.
 - If you set it up with version 0.2.5 or older from the downloaded file, run `watch install` again. See [Get a report on a schedule](scheduled-report.md).
 - On Windows, open **Task Scheduler** and look at **writehawk report** and its last result.
 

@@ -5,6 +5,27 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.9] - 2026-12-31
+
+### Security
+
+- On Windows every standard user could add files to `%ProgramData%\writehawk`. A
+  record planted there made an administrator's `rollback --apply` write any value
+  under `HKLM`. Only administrators can change the folder now, and a record that
+  somebody else could have written is ignored and named. Affects 0.1.0 to 0.2.8.
+- `watch install` could schedule a Python that a standard user can replace, with
+  full rights. It refuses that now, and a report folder that a standard user can
+  change. On Windows, the scheduled report needs a Python installed for all users.
+- Smaller ones: a link in place of writehawk's folder is refused, `schtasks` is
+  started by its full path, control characters in names are not printed, and no
+  file is written open to every user.
+
+### Fixed
+
+- A wrong time, a folder given to `--out`, a missing `--dir` and Ctrl+C end with a
+  message, not a Python traceback.
+- A name the output cannot show no longer ends a scan that is sent to a file.
+
 ## [0.2.8] - 2026-12-25
 
 ### Fixed
