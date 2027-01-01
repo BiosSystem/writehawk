@@ -5,20 +5,21 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
-## [0.2.9] - 2026-12-31
+## [0.2.9] - 2027-01-01
 
 ### Security
 
-- On Windows every standard user could add files to `%ProgramData%\writehawk`. A
-  record planted there made an administrator's `rollback --apply` write any value
-  under `HKLM`. Only administrators can change the folder now, and a record that
-  somebody else could have written is ignored and named. Affects 0.1.0 to 0.2.8.
-- `watch install` could schedule a Python that a standard user can replace, with
-  full rights. It refuses that now, and a report folder that a standard user can
-  change. On Windows, the scheduled report needs a Python installed for all users.
-- Smaller ones: a link in place of writehawk's folder is refused, `schtasks` is
-  started by its full path, control characters in names are not printed, and no
-  file is written open to every user.
+This version closes two local security holes that are in 0.1.0 to 0.2.8. Everyone
+should update. Both need an account on the same computer; neither works over the
+network.
+
+- Undo on Windows trusted files that a standard user could have written. Only
+  administrators can change writehawk's folder now, and a record that somebody else
+  could have written is ignored and named.
+- The scheduled report could use a Python that a standard user can change. That is
+  refused now, and so is a report folder that a standard user can change. On
+  Windows, the scheduled report needs a Python installed for all users.
+- Smaller safeguards around links, program paths, printed names and file rights.
 
 ### Fixed
 

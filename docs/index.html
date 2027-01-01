@@ -531,7 +531,7 @@ sudo env PYTHONPATH=$PWD/writehawk-0.2.9-py3-none-any.whl python3 -m writehawk s
         </tr>
         <tr>
           <td>Linux and NAS</td>
-          <td data-label="Tested">A UGREEN NAS with UGOS Pro, as a standard user: every rule read the NAS as it is set up. The test suite in Linux containers. Version 0.2.7 as root on an Ubuntu machine: the self-test, a Btrfs volume, the Docker, system log and swap fixes applied and undone, and a scheduled report started by cron.</td>
+          <td data-label="Tested">A UGREEN NAS with UGOS Pro, as a standard user: every rule read the NAS as it is set up. The test suite in Linux containers. As root on an Ubuntu machine: version 0.2.8 applied and undid the Docker (with Docker running), system log and swap fixes; version 0.2.7 ran with a Btrfs volume and a scheduled report started by cron.</td>
           <td data-label="Not tested yet">The full check as root on a NAS; DSM, TrueNAS and Unraid</td>
         </tr>
         <tr>
@@ -748,6 +748,7 @@ ratio = bytes written / distinct bytes covered; flushed = cache writes to the fi
     </div>
     <div>
       <h4>Download 0.2.9</h4>
+      <p>0.2.9 closes two local security holes in older versions. Everyone should update.</p>
       <ul>
         <li><a href="https://github.com/BiosSystem/writehawk/releases/download/v0.2.9/writehawk-0.2.9-py3-none-any.whl">Program (.whl)</a></li>
         <li><a href="https://github.com/BiosSystem/writehawk/releases/download/v0.2.9/writehawk-0.2.9.tar.gz">Source code (.tar.gz)</a></li>

@@ -67,7 +67,6 @@ Tried and not reached:
   the file. Seeing the NOCOW mark on single Btrfs folders was dropped: one missed
   folder would make the rule read FIXED wrongly (#34).
 - 31 December: 0.2.9. Every feature was run again and the code was read as an
-  attacker would. A standard user on the same PC could plant a record that an
-  administrator's undo carried out, and the scheduled report could run a Python
-  that such a user can replace. Both are fixed. Version 0.2.8 ran as root on an
+  attacker would. That found two local security holes in 0.1.0 to 0.2.8, in undo
+  and in the scheduled report. Both are closed. Version 0.2.8 ran as root on an
   Ubuntu machine with Docker running, which had been missing.
