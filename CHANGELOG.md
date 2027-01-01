@@ -5,6 +5,28 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.9] - 2027-01-01
+
+### Security
+
+This version closes two local security holes that are in 0.1.0 to 0.2.8. Everyone
+should update. Both need an account on the same computer; neither works over the
+network.
+
+- Undo on Windows trusted files that a standard user could have written. Only
+  administrators can change writehawk's folder now, and a record that somebody else
+  could have written is ignored and named.
+- The scheduled report could use a Python that a standard user can change. That is
+  refused now, and so is a report folder that a standard user can change. On
+  Windows, the scheduled report needs a Python installed for all users.
+- Smaller safeguards around links, program paths, printed names and file rights.
+
+### Fixed
+
+- A wrong time, a folder given to `--out`, a missing `--dir` and Ctrl+C end with a
+  message, not a Python traceback.
+- A name the output cannot show no longer ends a scan that is sent to a file.
+
 ## [0.2.8] - 2026-12-25
 
 ### Fixed

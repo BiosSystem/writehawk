@@ -7,7 +7,7 @@
 Made by [BiosSystem](https://github.com/BiosSystem)
 
 [Project page](https://snipli.fyi/repo-writehawk-page) ·
-[Download 0.2.8](https://github.com/BiosSystem/writehawk/releases/tag/v0.2.8) ·
+[Download 0.2.9](https://github.com/BiosSystem/writehawk/releases/tag/v0.2.9) ·
 [Help](https://snipli.fyi/repo-writehawk-help) ·
 [Changelog](CHANGELOG.md) ·
 [History](HISTORY.md) ·
@@ -39,7 +39,7 @@ guide for people who have never used a command line.
 2. Open PowerShell and install writehawk:
 
    ```powershell
-   python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.8/writehawk-0.2.8-py3-none-any.whl
+   python -m pip install https://github.com/BiosSystem/writehawk/releases/download/v0.2.9/writehawk-0.2.9-py3-none-any.whl
    ```
 
 3. Run the check. It watches for about 20 seconds and changes nothing:
@@ -57,14 +57,14 @@ nothing to install. This also works where `pip` is missing, as on UGREEN UGOS.
 The last line is the full check as root:
 
 ```sh
-curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.8/writehawk-0.2.8-py3-none-any.whl
-PYTHONPATH=$PWD/writehawk-0.2.8-py3-none-any.whl python3 -m writehawk scan
-sudo env PYTHONPATH=$PWD/writehawk-0.2.8-py3-none-any.whl python3 -m writehawk scan
+curl -LO https://github.com/BiosSystem/writehawk/releases/download/v0.2.9/writehawk-0.2.9-py3-none-any.whl
+PYTHONPATH=$PWD/writehawk-0.2.9-py3-none-any.whl python3 -m writehawk scan
+sudo env PYTHONPATH=$PWD/writehawk-0.2.9-py3-none-any.whl python3 -m writehawk scan
 ```
 
 ## Example
 
-Output of writehawk 0.2.8 for a PC with the affected NVIDIA driver (the
+Output of writehawk 0.2.9 for a PC with the affected NVIDIA driver (the
 graphics card is an example, source links are left out):
 
 ```text
@@ -154,12 +154,19 @@ nothing in place, run `writehawk watch remove` if you set up the scheduled
 report, then `python -m pip uninstall writehawk`. Delete
 `%ProgramData%\writehawk` (Windows) or `/var/lib/writehawk` (Linux) last.
 
+## Security update
+
+0.2.9 closes two local security holes that are in 0.1.0 to 0.2.8. Everyone should
+update. Both need an account on the same computer; neither works over the network.
+writehawk makes no network connection, so an older version does not tell you about
+this. Install 0.2.9 the same way you installed the old one.
+
 ## What has been tested
 
 | Area | Tested | Not tested yet |
 |---|---|---|
 | Windows | A Windows 11 PC. The full test suite as administrator in Windows Sandbox (a throwaway Windows 11). Windows Server 2022 and 2025 with Python 3.15: 0.2.7 passed 100 self-tests in a row on each. Server 2022 shares its core with Windows 10 | A Windows 10 PC |
-| Linux and NAS | A UGREEN NAS with UGOS Pro as a standard user: every rule read the NAS as it is set up. The test suite in Linux containers. 0.2.7 as root on an Ubuntu machine: the self-test, a Btrfs volume, the Docker, journald and swap fixes applied and undone, and a scheduled report started by cron | The full check as root on a NAS; DSM, TrueNAS, Unraid |
+| Linux and NAS | A UGREEN NAS with UGOS Pro as a standard user: every rule read the NAS as it is set up. The test suite in Linux containers. As root on an Ubuntu machine: 0.2.8 applied and undid the Docker (with Docker running), journald and swap fixes; 0.2.7 ran with a Btrfs volume and a scheduled report started by cron | The full check as root on a NAS; DSM, TrueNAS, Unraid |
 | NVIDIA and AMD problems | A replay of each problem's write pattern at the real file locations. A PC with the affected NVIDIA driver and its workaround off for three minutes: the loop did not start, writehawk read EXPOSED | Catching either loop while it runs |
 | Making and undoing a change | Byte for byte on a test registry key and a test service in Windows Sandbox, and the NVIDIA workaround on NVIDIA's own service on a PC with the affected driver | AMD's own service |
 
