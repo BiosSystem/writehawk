@@ -70,3 +70,8 @@ Tried and not reached:
   attacker would. That found two local security holes in 0.1.0 to 0.2.8, in undo
   and in the scheduled report. Both are closed. Version 0.2.8 ran as root on an
   Ubuntu machine with Docker running, which had been missing.
+
+## January 2027
+
+- 1 January: 0.2.9 released (#38).
+- 2 January: a description of how writehawk works inside.

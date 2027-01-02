@@ -1,6 +1,8 @@
 # Settings for the Help section. The project page and the releases archive are
 # plain HTML without front matter and are copied as they are.
 title: writehawk
+# Read on GitHub, not part of the site.
+exclude: [ARCHITECTURE.md]
 site_url: https://biossystem.github.io/writehawk
 version: "0.2.9"
 python: https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.exe
