@@ -107,6 +107,13 @@ before the change, and every change can be undone from that record.
 - 26 November, 0.2.4: `selftest` names root-owned Linux programs correctly. The
   check itself was right.
 - 24 December, 0.2.6: the scheduled report runs from a copy only root can change.
+- 25 December, 0.2.8: undoing the Docker setting keeps edits made since, and a
+  `daemon.json` that is not valid JSON is left alone.
+- 31 December: the code was reviewed as an attacker would read it, together with
+  the history of this repository and the packages used to build a release.
+- 1 January 2027, 0.2.9: the two local security holes found in that review are
+  closed, in undo and in the scheduled report. They are in 0.1.0 to 0.2.8 and need
+  an account on the same computer. Everyone should update.
 
 ## In scope
 

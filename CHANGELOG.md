@@ -5,6 +5,11 @@ Versions follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Documentation
+
+- [How writehawk works inside](docs/ARCHITECTURE.md).
+- The security policy lists the review of 31 December and what 0.2.9 closed.
+
 ## [0.2.9] - 2027-01-01
 
 ### Security

@@ -11,6 +11,7 @@ Made by [BiosSystem](https://github.com/BiosSystem)
 [Help](https://snipli.fyi/repo-writehawk-help) ·
 [Changelog](CHANGELOG.md) ·
 [History](HISTORY.md) ·
+[How it works](docs/ARCHITECTURE.md) ·
 [Security](SECURITY.md)
 
 </div>
